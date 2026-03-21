@@ -1,0 +1,24 @@
+# Source files
+src/
+
+# Tests
+tests/
+
+# TypeScript configuration
+tsconfig.json
+
+# Development dependencies and lock files
+node_modules/
+package-lock.json
+
+# Coverage reports
+coverage/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# Editor configuration
+.editorconfig
